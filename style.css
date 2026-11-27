@@ -1,4 +1,4 @@
-<style>
+
         *{
             margin: 0px;
             padding: 0px;
@@ -35,9 +35,14 @@
         }
         #top{
             background-color: rgb(57, 120, 99);
+            background-image: url(animals.jpg) ;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
         }
         #bottom{
             background-color: aqua;
+            background-image: url(jungle.jpg);
         }
         .container{
             height: 150px;
@@ -91,4 +96,3 @@
             background-color: rgb(100, 149, 237);
             color: rgb(127, 255, 212);
         }
-    </style>
